@@ -1,0 +1,7 @@
+@media (max-width: 768px) {
+  /* Gaya ini hanya berlaku jika body memiliki class 'sidebar-locked' */
+  body.sidebar-locked.sidebar-toggled .sidebar {
+    margin-left: 0 !important;
+    width: 14rem !important; /* Lebar sidebar SB Admin 2 */
+  }
+}
